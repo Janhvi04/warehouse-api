@@ -156,7 +156,8 @@ AUTH_USER_MODEL='accounts.CustomUser'
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
-    "http://127.0.0.1.5173",
+    "http://127.0.0.1:5173",
+    "https://warehouse-ui-i23b.onrender.com",
 ]
 
 REST_FRAMEWORK = {
